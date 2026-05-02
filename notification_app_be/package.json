@@ -1,0 +1,29 @@
+{
+  "name": "campus-hiring-backend",
+  "version": "1.0.0",
+  "description": "Production-grade backend for campus hiring evaluation — logging, auth, knapsack scheduler, notifications microservice",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": ["campus", "hiring", "evaluation", "backend", "knapsack", "notifications"],
+  "author": "Senior Backend Engineer",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "axios-retry": "^4.4.1",
+    "bull": "^4.16.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "ioredis": "^5.4.1",
+    "joi": "^17.13.3",
+    "mongoose": "^8.5.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
